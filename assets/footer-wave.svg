@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110" role="img" aria-label="Animated wave footer">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C5CFC" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0.32"/>
+    </linearGradient>
+    <style>
+      .w1 { animation: shift 9s linear infinite; }
+      .w2 { animation: shift 14s linear infinite reverse; }
+      @keyframes shift {
+        from { transform: translateX(0px); }
+        to { transform: translateX(-600px); }
+      }
+    </style>
+    <clipPath id="fc"><rect width="1200" height="110" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#fc)">
+    <rect width="1200" height="110" fill="#09090B"/>
+    <path class="w1" fill="url(#g1)" d="M0,62 C150,24 300,98 450,62 C600,26 750,98 900,62 C1050,26 1200,98 1350,62 C1500,26 1650,98 1800,62 L1800,110 L0,110 Z"/>
+    <path class="w2" fill="url(#g2)" d="M0,74 C150,104 300,38 450,74 C600,104 750,38 900,74 C1050,104 1200,38 1350,74 C1500,104 1650,38 1800,74 L1800,110 L0,110 Z"/>
+    <text x="600" y="96" text-anchor="middle" fill="#FAFAFA" fill-opacity="0.88" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.8">&#9679;  DESIGNED TO STAND OUT &#183; BUILT TO LAST  &#9679;</text>
+  </g>
+</svg>

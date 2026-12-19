@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/hero.svg?v=4" alt="Akshay Meshram — Full-Stack & Mobile Engineer" width="100%" />
+<img src="assets/hero.svg?v=5" alt="Akshay Meshram — Full-Stack & Mobile Engineer" width="100%" />
 
 <br />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=C4B5FD&center=true&vCenter=true&width=640&lines=Shipping+offline-first+Android+apps+%F0%9F%93%B1;Full-Stack+Web+%26+3D+Experiences+%E2%9C%A8;Creator+of+SpendDot.+%E2%80%94+Zero+Cloud.+Zero+Ads.;Obsessed+with+clean+architecture+%26+modern+UI+%E2%9A%A1)](https://portfolio-3d-three-drab.vercel.app/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=C4B5FD&center=true&vCenter=true&width=680&lines=Solving+real-world+problems+with+clean+code+%F0%9F%9A%80;Shipping+offline-first+Android+apps+%F0%9F%93%B1;Full-Stack+Web+%26+Interactive+3D+Experiences+%E2%9C%A8;Creator+of+SpendDot.+%E2%80%94+Zero+Cloud.+Zero+Ads.)](https://portfolio-3d-three-drab.vercel.app/)
 
 <p>
   <a href="https://portfolio-3d-three-drab.vercel.app/">
@@ -17,21 +17,26 @@
     <img src="https://img.shields.io/badge/Email-Say_Hi-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://akshaymeshram799.github.io/spenddot-privacy/">
-    <img src="https://img.shields.io/badge/SpendDot-Android_App-F43F5E?style=for-the-badge&logo=android&logoColor=white" alt="SpendDot" />
+    <img src="https://img.shields.io/badge/SpendDot-Privacy_Live-F43F5E?style=for-the-badge&logo=android&logoColor=white" alt="SpendDot" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=Akshaymeshram799&label=PROFILE+VIEWS&color=7C5CFC&style=for-the-badge" alt="Profile Views" />
 </p>
+
+<img src="assets/metrics-strip.svg?v=1" alt="Engineering HUD Metrics" width="100%" />
 
 </div>
 
-<img src="assets/pulse.svg?v=1" width="100%" alt="" />
+<br />
 
-### Terminal Overview
+<img src="assets/pulse.svg?v=2" width="100%" alt="" />
+
+### Terminal Identity
 
 <p align="center">
-  <img src="assets/terminal.svg" alt="akshay@dev terminal" width="100%" />
+  <img src="assets/terminal.svg?v=2" alt="akshay@dev terminal" width="100%" />
 </p>
 
----
+<br />
 
 ### Featured Product — `SpendDot.`
 
@@ -39,16 +44,27 @@
   <tr>
     <td>
       <strong>100% Offline Android Trial Guard, Real-Time SMS/UPI Expense Tracker &amp; Splitwise-Style Bill Splitter.</strong><br /><br />
-      &#8226; <strong>Real-Time Auto-Track:</strong> Native Kotlin <code>NotificationListenerService</code> (zero <code>READ_SMS</code> permission, drops OTP/CVV/MPIN).<br />
+      &#8226; <strong>Real-Time Auto-Track:</strong> Native Kotlin <code>NotificationListenerService</code> (zero <code>READ_SMS</code> permission, drops OTP/CVV/MPIN before queuing).<br />
       &#8226; <strong>Free-Trial Guard:</strong> Dual local alerts (3 days &amp; 1 day before renewal) + direct cancel links.<br />
       &#8226; <strong>Splitwise-Style Groups:</strong> Exact cent-rounded equal splits, simplified settlements &amp; WhatsApp/SMS reminders.<br />
       &#8226; <strong>6-Month Forecast &amp; PIN Lock:</strong> Dot-matrix 4-digit PIN lock + obsidian Light &amp; Dark fintech UI.<br /><br />
-      <a href="https://akshaymeshram799.github.io/spenddot-privacy/">Privacy Policy &#8594;</a>
+      <a href="https://akshaymeshram799.github.io/spenddot-privacy/"><strong>View Live Privacy Policy &#8594;</strong></a>
     </td>
   </tr>
 </table>
 
----
+<details>
+  <summary><strong>&#9889; Engineering Principles &amp; What I'm Exploring Next</strong></summary>
+  <br />
+  <ul>
+    <li><strong>Solve the real problem first</strong> — validate user pain points before writing line #1.</li>
+    <li><strong>Offline-first &amp; privacy-by-default</strong> — zero unnecessary permissions, zero dark patterns.</li>
+    <li><strong>Test what matters</strong> — strict TypeScript, isolated domain engines, real SQLite integration &amp; emulator E2E.</li>
+    <li><strong>Currently exploring:</strong> On-device AI/ML Kit, native Kotlin widgets, and interactive WebGL / 3D interfaces.</li>
+  </ul>
+</details>
+
+<br />
 
 ### Tech Stack
 
@@ -56,16 +72,20 @@
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,kotlin,androidstudio,sqlite,postgres,tailwind,git,github,linux&perline=13&theme=dark" alt="Tech Stack" />
 </p>
 
----
+<br />
 
-### GitHub Analytics
+### GitHub Analytics &amp; Trophies
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Akshaymeshram799&show_icons=true&hide_border=true&bg_color=0D0D14&title_color=A78BFA&icon_color=10B981&text_color=E4E4E7&ring_color=7C5CFC" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Akshaymeshram799&hide_border=true&background=0D0D14&ring=7C5CFC&fire=F43F5E&currStreakLabel=A78BFA&sideLabels=E4E4E7&currStreakNum=FAFAFA&sideNums=FAFAFA&dates=71717A" alt="GitHub Streak" />
 </p>
 
-<img src="assets/pulse.svg?v=1" width="100%" alt="" />
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Akshaymeshram799&theme=radical&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
+</p>
+
+<img src="assets/pulse.svg?v=2" width="100%" alt="" />
 
 ### Contribution Snake
 
@@ -77,6 +97,6 @@
   </picture>
 </p>
 
-<div align="center">
-  <sub>&#9679; Built with discipline in India &#183; Let's build something people remember.</sub>
-</div>
+<br />
+
+<img src="assets/footer-wave.svg?v=1" width="100%" alt="" />

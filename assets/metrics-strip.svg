@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 118" width="1200" height="118" role="img" aria-label="Live engineering metrics HUD">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+      .pulse { animation: pl 1.8s ease-in-out infinite; }
+      @keyframes pl { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .barAnim { animation: grow 2.8s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: left; }
+      @keyframes grow { 0% { transform: scaleX(0.35); } 100% { transform: scaleX(1); } }
+      .ringSpin { stroke-dasharray: 72 100; animation: dash 2.6s ease-in-out infinite alternate; }
+      @keyframes dash { 0% { stroke-dasharray: 38 100; } 100% { stroke-dasharray: 88 100; } }
+    </style>
+  </defs>
+
+  <!-- Card 1: Shipped -->
+  <rect x="0" y="6" width="286" height="106" rx="18" fill="#13131A" stroke="#262633" stroke-width="1.2"/>
+  <circle class="pulse" cx="24" cy="30" r="4.5" fill="#10B981"/>
+  <text x="36" y="34" fill="#71717A" class="mono" font-size="11" font-weight="700" letter-spacing="1.2">01 &#183; FLAGSHIP APP</text>
+  <text x="20" y="70" fill="#FAFAFA" class="sans" font-size="28" font-weight="800" letter-spacing="-0.8">SpendDot<tspan fill="#F43F5E">.</tspan></text>
+  <text x="20" y="94" fill="#6EE7B7" class="mono" font-size="11">v2.4 &#183; Play Store Ready</text>
+
+  <!-- Card 2: Architecture -->
+  <rect x="304" y="6" width="286" height="106" rx="18" fill="#13131A" stroke="#262633" stroke-width="1.2"/>
+  <circle class="pulse" style="animation-delay:0.4s" cx="328" cy="30" r="4.5" fill="#7C5CFC"/>
+  <text x="340" y="34" fill="#71717A" class="mono" font-size="11" font-weight="700" letter-spacing="1.2">02 &#183; CORE FOCUS</text>
+  <text x="324" y="70" fill="#FAFAFA" class="sans" font-size="25" font-weight="800" letter-spacing="-0.6">Offline + Native</text>
+  <rect x="324" y="84" width="246" height="6" rx="3" fill="#262633"/>
+  <rect class="barAnim" x="324" y="84" width="220" height="6" rx="3" fill="#7C5CFC"/>
+
+  <!-- Card 3: Test Discipline -->
+  <rect x="608" y="6" width="286" height="106" rx="18" fill="#13131A" stroke="#262633" stroke-width="1.2"/>
+  <circle class="pulse" style="animation-delay:0.8s" cx="632" cy="30" r="4.5" fill="#10B981"/>
+  <text x="644" y="34" fill="#71717A" class="mono" font-size="11" font-weight="700" letter-spacing="1.2">03 &#183; QUALITY GATE</text>
+  <text x="628" y="70" fill="#FAFAFA" class="sans" font-size="26" font-weight="800" letter-spacing="-0.6">36 / 36 Pass</text>
+  <text x="628" y="94" fill="#A78BFA" class="mono" font-size="11">TS Strict &#183; Jest &#183; SQLite E2E</text>
+  <circle cx="852" cy="64" r="18" fill="none" stroke="#262633" stroke-width="4.5"/>
+  <circle class="ringSpin" cx="852" cy="64" r="18" fill="none" stroke="#10B981" stroke-width="4.5" stroke-linecap="round" transform="rotate(-90 852 64)"/>
+
+  <!-- Card 4: Mindset -->
+  <rect x="912" y="6" width="288" height="106" rx="18" fill="#13131A" stroke="#262633" stroke-width="1.2"/>
+  <circle class="pulse" style="animation-delay:1.2s" cx="936" cy="30" r="4.5" fill="#F43F5E"/>
+  <text x="948" y="34" fill="#71717A" class="mono" font-size="11" font-weight="700" letter-spacing="1.2">04 &#183; BUILD ETHOS</text>
+  <text x="932" y="70" fill="#FAFAFA" class="sans" font-size="25" font-weight="800" letter-spacing="-0.6">Ship Real Value</text>
+  <text x="932" y="94" fill="#FDA4AF" class="mono" font-size="11">Zero Bloat &#183; Privacy First</text>
+</svg>
