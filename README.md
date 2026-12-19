@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg?v=3" alt="Akshay Meshram — Full-Stack & Mobile Engineer" width="100%" />
+<img src="assets/hero.svg?v=4" alt="Akshay Meshram — Full-Stack & Mobile Engineer" width="100%" />
 
 <br />
 
@@ -23,7 +23,7 @@
 
 </div>
 
----
+<img src="assets/pulse.svg?v=1" width="100%" alt="" />
 
 ### Terminal Overview
 
@@ -65,7 +65,7 @@
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Akshaymeshram799&hide_border=true&background=0D0D14&ring=7C5CFC&fire=F43F5E&currStreakLabel=A78BFA&sideLabels=E4E4E7&currStreakNum=FAFAFA&sideNums=FAFAFA&dates=71717A" alt="GitHub Streak" />
 </p>
 
----
+<img src="assets/pulse.svg?v=1" width="100%" alt="" />
 
 ### Contribution Snake
 

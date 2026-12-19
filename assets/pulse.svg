@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="1200" height="54" role="img" aria-label="Animated signal divider">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#09090B" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#7C5CFC" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#F43F5E" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .pulsePath {
+        stroke-dasharray: 220 1200;
+        animation: travel 3.6s linear infinite;
+      }
+      @keyframes travel {
+        from { stroke-dashoffset: 1420; }
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+  <path d="M0 27 L420 27 L446 27 L462 11 L478 43 L496 7 L514 45 L532 19 L548 27 L780 27 L802 15 L818 39 L834 27 L1200 27"
+        fill="none" stroke="#262633" stroke-width="1.5"/>
+  <path class="pulsePath" d="M0 27 L420 27 L446 27 L462 11 L478 43 L496 7 L514 45 L532 19 L548 27 L780 27 L802 15 L818 39 L834 27 L1200 27"
+        fill="none" stroke="url(#waveGrad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
