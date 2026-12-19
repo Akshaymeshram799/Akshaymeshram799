@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Akshay Meshram — Full-Stack & Mobile Engineer" width="100%" />
+<img src="assets/hero.svg?v=3" alt="Akshay Meshram — Full-Stack & Mobile Engineer" width="100%" />
 
 <br />
 
