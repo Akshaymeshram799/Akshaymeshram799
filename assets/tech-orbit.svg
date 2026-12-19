@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Animated tech stack constellation">
+  <defs>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C5CFC" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+      .spinSlow { transform-origin: 600px 130px; animation: spin 26s linear infinite; }
+      .spinMed  { transform-origin: 600px 130px; animation: spinR 18s linear infinite; }
+      @keyframes spin  { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinR { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      .breathe { animation: br 2.8s ease-in-out infinite; transform-origin: 600px 130px; }
+      @keyframes br { 0%,100% { transform: scale(0.95); opacity: 0.7; } 50% { transform: scale(1.06); opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="260" rx="22" fill="#09090B" stroke="#262633" stroke-width="1.2"/>
+  <circle class="breathe" cx="600" cy="130" r="120" fill="url(#coreGlow)"/>
+
+  <!-- Concentric dashed orbital tracks -->
+  <ellipse cx="600" cy="130" rx="195" ry="74" fill="none" stroke="#7C5CFC" stroke-opacity="0.30" stroke-width="1.2" stroke-dasharray="6 8"/>
+  <ellipse cx="600" cy="130" rx="340" ry="102" fill="none" stroke="#10B981" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="4 10"/>
+  <ellipse cx="600" cy="130" rx="490" ry="118" fill="none" stroke="#F43F5E" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 12"/>
+
+  <!-- Central Core -->
+  <circle cx="600" cy="130" r="40" fill="#13131A" stroke="#7C5CFC" stroke-width="2"/>
+  <text x="600" y="137" text-anchor="middle" fill="#FAFAFA" class="sans" font-size="22" font-weight="800" letter-spacing="-0.8">AM<tspan fill="#F43F5E">.</tspan></text>
+
+  <!-- Orbiting glow dots -->
+  <g class="spinMed">
+    <circle cx="600" cy="56" r="5" fill="#A78BFA"/>
+    <circle cx="600" cy="204" r="4.5" fill="#10B981"/>
+  </g>
+  <g class="spinSlow">
+    <circle cx="260" cy="130" r="4.5" fill="#6EE7B7"/>
+    <circle cx="940" cy="130" r="4.5" fill="#F43F5E"/>
+  </g>
+
+  <!-- Clean Floating Tech Pills -->
+  <g>
+    <rect x="330" y="34" width="136" height="32" rx="16" fill="#13131A" stroke="#3178C6" stroke-width="1.2"/>
+    <text x="398" y="54" text-anchor="middle" fill="#93C5FD" class="mono" font-size="12" font-weight="700">TypeScript</text>
+
+    <rect x="734" y="34" width="150" height="32" rx="16" fill="#13131A" stroke="#7C5CFC" stroke-width="1.2"/>
+    <text x="809" y="54" text-anchor="middle" fill="#C4B5FD" class="mono" font-size="12" font-weight="700">React Native</text>
+
+    <rect x="118" y="114" width="120" height="32" rx="16" fill="#13131A" stroke="#A855F7" stroke-width="1.2"/>
+    <text x="178" y="134" text-anchor="middle" fill="#E9D5FF" class="mono" font-size="12" font-weight="700">Kotlin</text>
+
+    <rect x="962" y="114" width="120" height="32" rx="16" fill="#13131A" stroke="#10B981" stroke-width="1.2"/>
+    <text x="1022" y="134" text-anchor="middle" fill="#6EE7B7" class="mono" font-size="12" font-weight="700">Node.js</text>
+
+    <rect x="330" y="194" width="136" height="32" rx="16" fill="#13131A" stroke="#10B981" stroke-width="1.2"/>
+    <text x="398" y="214" text-anchor="middle" fill="#6EE7B7" class="mono" font-size="12" font-weight="700">SQLite</text>
+
+    <rect x="734" y="194" width="150" height="32" rx="16" fill="#13131A" stroke="#F43F5E" stroke-width="1.2"/>
+    <text x="809" y="214" text-anchor="middle" fill="#FDA4AF" class="mono" font-size="12" font-weight="700">3D Web / React</text>
+  </g>
+</svg>
